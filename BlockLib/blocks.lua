@@ -1,3 +1,7 @@
+--[[
+The block library was compiled using a script. This is not apart of the source code, from all we know.
+]]--
+
 return {
 	Actions = {
 		AbortRocketPropulsion = {name = "Abort Rocket Propulsion", does = "Makes a rocket propulsion object stop following its target.", inputs = {"RocketPropulsion"}, outputs = {}},
