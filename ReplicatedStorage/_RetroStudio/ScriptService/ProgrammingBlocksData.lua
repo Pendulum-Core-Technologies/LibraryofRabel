@@ -665,6 +665,7 @@ for Key, Value in script.Parent.Blocks:GetChildren() do
 end
 
 require(script.SafeRequire).BlocksList = Data3.BlocksList
+-- saferequire returns nil if i can remember, so this is pretty pointless
 
 table.freeze(Data3)
 return Data3
