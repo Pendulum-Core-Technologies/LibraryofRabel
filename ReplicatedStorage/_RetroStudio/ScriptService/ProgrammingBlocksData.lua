@@ -1,7 +1,3 @@
--- Script Path: game:GetService("ReplicatedStorage")._RetroStudio.ScriptService.ProgrammingBlocksData
--- Took 0.01s to decompile.
--- Executor: Codex (0.750.0.7502041)
-
 local Types = require(script.Parent:WaitForChild("Types"))
 local Color3FromRGB = Color3.fromRGB
 local Data = { Deprecated = { DisplayColor = Color3FromRGB(255, 92, 38), TabIcon = "", ListOrder = 0 } }
