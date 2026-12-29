@@ -1,7 +1,3 @@
--- Script Path: game:GetService("ReplicatedStorage")._RetroStudio.HashLib
--- Took 0.16s to decompile.
--- Executor: Codex (0.750.0.7502041)
-
 local Base64 = require(script.Base64)
 local Ipairs = ipairs
 local Bit32Band = bit32.band
@@ -914,7 +910,7 @@ for Index7 = 224, 256, 32 do
         Items2[Index8] = Bit32Bxor(Data[Index8], 2.779096485e+09) % 4.294967296e+09
     end
 
-    Sha512Feed128(Items, Items2, "SHA-512/" .. tostring(Index7) .. "€" .. string.rep("\x00", 115) .. "X", 0, 128)
+    Sha512Feed128(Items, Items2, "SHA-512/" .. tostring(Index7) .. "Â€" .. string.rep("\x00", 115) .. "X", 0, 128)
     Data13[Index7] = Items
     Data14[Index7] = Items2
 end
@@ -1019,7 +1015,7 @@ local function Sha256ext(Arg1, Arg2)
             if Text then
                 local List6 = table.create(10)
                 List6[1] = Text
-                List6[2] = "€"
+                List6[2] = "Â€"
                 List6[3] = string.rep("\x00", (-9 - Value) % 64 + 1)
                 Text = nil
                 Value = Value * 1.1102230246251565e-16
@@ -1103,7 +1099,7 @@ local function Sha512ext(Arg1, Arg2)
             if Text then
                 local List4 = table.create(3)
                 List4[1] = Text
-                List4[2] = "€"
+                List4[2] = "Â€"
                 List4[3] = string.rep("\x00", (-17 - Value) % 128 + 9)
                 Text = nil
                 Value = Value * 1.1102230246251565e-16
@@ -1197,7 +1193,7 @@ local function Md5(Arg1)
             if Text then
                 local List6 = table.create(3)
                 List6[1] = Text
-                List6[2] = "€"
+                List6[2] = "Â€"
                 List6[3] = string.rep("\x00", (-9 - Value) % 64)
                 Text = nil
                 Value = Value * 8
@@ -1272,7 +1268,7 @@ local function Sha1(Arg1)
             if Text then
                 local List4 = table.create(10)
                 List4[1] = Text
-                List4[2] = "€"
+                List4[2] = "Â€"
                 List4[3] = string.rep("\x00", (-9 - Value) % 64 + 1)
                 Text = nil
                 Value = Value * 1.1102230246251565e-16
@@ -1350,7 +1346,7 @@ local function Keccak(Arg1, Arg2, Arg3, Arg4)
                 local Text5 = Text
                 Text = Text5 .. (#Text + 1 == Arg1 and string.char(Value5 + 128) or string.char(Value5) .. string.rep(
                     "\x00", (-2 - #Text) % Arg1
-                ) .. "€")
+                ) .. "Â€")
 
                 local Text6 = Text
                 local Count6 = #Text
