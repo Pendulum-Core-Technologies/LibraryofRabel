@@ -1,7 +1,3 @@
--- Script Path: game:GetService("ReplicatedStorage")._RetroStudio.ScriptService.LoadModules["0000000000000002"]
--- Took 0.04s to decompile.
--- Executor: Codex (0.750.0.7502041)
-
 local ProgrammingBlocksData = require(script.Parent.Parent:WaitForChild("ProgrammingBlocksData", nil))
 local function FormatBoolOut(Text)
     return if Text == "1" then true else false
